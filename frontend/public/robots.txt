@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /quan-tri
+Disallow: /api/
+
+# Sau khi có tên miền, thêm dòng: Sitemap: https://TEN-MIEN-CUA-BAN/sitemap.xml
